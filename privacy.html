@@ -1,1 +1,268 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kebijakan Privasi — FinLite</title>
+  <meta name="description" content="Kebijakan Privasi resmi aplikasi FinLite terkait penyimpanan data lokal dan penggunaan Google Drive API (drive.appdata)." />
+  <style>
+    :root {
+      --bg: #0a0f1d;
+      --surface: #111827;
+      --border: #1f2937;
+      --accent: #6366f1;
+      --accent-hover: #818cf8;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+    }
 
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.72;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 40px 20px 56px;
+      flex: 1;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 40px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 700;
+      font-size: 1.2rem;
+    }
+
+    .logo {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: linear-gradient(135deg, var(--accent), #4f46e5);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      color: #fff;
+    }
+
+    header a.back {
+      color: var(--accent-hover);
+      text-decoration: none;
+      font-size: 0.93rem;
+    }
+
+    header a.back:hover {
+      text-decoration: underline;
+    }
+
+    article {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+    }
+
+    h1 {
+      font-size: clamp(1.6rem, 4vw, 2.1rem);
+      letter-spacing: -0.02em;
+      margin-bottom: 6px;
+    }
+
+    .updated {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-bottom: 28px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h2 {
+      font-size: 1.15rem;
+      color: var(--text);
+      margin-top: 28px;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: #cbd5e1;
+      margin-bottom: 12px;
+      font-size: 0.97rem;
+    }
+
+    ul {
+      padding-left: 22px;
+      margin-bottom: 14px;
+      color: #cbd5e1;
+      font-size: 0.96rem;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    code {
+      background-color: rgba(99, 102, 241, 0.14);
+      color: #c7d2fe;
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 0.9em;
+    }
+
+    .callout {
+      background-color: rgba(99, 102, 241, 0.08);
+      border-left: 3px solid var(--accent);
+      padding: 14px 16px;
+      border-radius: 8px;
+      margin: 16px 0;
+    }
+
+    .callout p {
+      margin-bottom: 0;
+      font-size: 0.93rem;
+    }
+
+    a {
+      color: var(--accent-hover);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px 20px;
+      text-align: center;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    @media (max-width: 520px) {
+      article {
+        padding: 24px 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="index.html">
+        <span class="logo">F</span>
+        <span>FinLite</span>
+      </a>
+      <a class="back" href="index.html">&larr; Kembali ke Beranda</a>
+    </header>
+
+    <article>
+      <h1>Kebijakan Privasi FinLite</h1>
+      <p class="updated">Terakhir diperbarui: 26 Desember 2026</p>
+
+      <p>
+        Kebijakan Privasi ini menjelaskan bagaimana aplikasi <strong>FinLite</strong> (dikembangkan oleh <strong>Muhammad 'Arda Rizqy Fauzan</strong>) menangani informasi Anda saat menggunakan aplikasi, termasuk fitur pencadangan (backup) dan pemulihan (restore) opsional melalui Google Drive.
+      </p>
+
+      <h2>1. Penyimpanan Data Lokal (Local-First)</h2>
+      <p>
+        Seluruh data keuangan yang Anda masukkan ke dalam FinLite—termasuk catatan transaksi, kategori, target anggaran, dan arsip laporan—disimpan secara lokal di perangkat Anda. Developer tidak mengoperasikan server backend untuk mengumpulkan, menyimpan, atau memantau data keuangan Anda.
+      </p>
+
+      <h2>2. Data yang Diakses melalui Akun Google &amp; Google Drive API</h2>
+      <p>
+        Menghubungkan akun Google di FinLite bersifat <strong>opsional</strong> dan hanya diperlukan apabila Anda ingin menggunakan fitur pencadangan dan pemulihan data ke Google Drive. Saat Anda login dengan Google, FinLite mengakses data berikut secara terbatas:
+      </p>
+      <ul>
+        <li>
+          <strong>Informasi akun dasar (email &amp; profil):</strong> digunakan semata-mata untuk autentikasi serta menampilkan status akun Google yang sedang terhubung di dalam aplikasi.
+        </li>
+        <li>
+          <strong>Google Drive App Data (<code>https://www.googleapis.com/auth/drive.appdata</code>):</strong> digunakan untuk menyimpan, membaca, dan memulihkan file cadangan (backup) database FinLite di folder khusus aplikasi yang tersembunyi (<em>Application Data folder</em>) pada akun Google Drive milik Anda sendiri.
+        </li>
+      </ul>
+      <p>
+        FinLite <strong>tidak</strong> dapat melihat, membaca, mengubah, atau menghapus file, foto, maupun folder lain yang tersimpan di Google Drive Anda.
+      </p>
+
+      <h2>3. Penggunaan &amp; Pembagian Data</h2>
+      <p>Data yang diakses oleh FinLite:</p>
+      <ul>
+        <li>Hanya digunakan untuk menjalankan fitur inti yang Anda minta (autentikasi, backup, dan restore data).</li>
+        <li>Tidak pernah dijual atau dibagikan kepada pihak ketiga untuk tujuan pemasaran maupun periklanan.</li>
+        <li>Tidak digunakan untuk analitik pelacakan lintas aplikasi, pembuatan profil iklan, ataupun pelatihan model kecerdasan buatan (AI).</li>
+      </ul>
+
+      <div class="callout">
+        <p>
+          <strong>Google API Services User Data Policy (Limited Use):</strong><br />
+          FinLite's use and transfer to any other app of information received from Google APIs will adhere to the
+          <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>,
+          including the Limited Use requirements.
+        </p>
+      </div>
+
+      <h2>4. Keamanan Data</h2>
+      <p>
+        Proses pengiriman file cadangan berlangsung langsung antara perangkat Anda dan server Google Drive melalui koneksi terenkripsi (HTTPS). File cadangan Anda sepenuhnya tersimpan dalam kuota dan perlindungan keamanan akun Google milik Anda sendiri.
+      </p>
+
+      <h2>5. Kontrol &amp; Penghapusan Data</h2>
+      <p>Anda memiliki kendali penuh atas data Anda kapan saja:</p>
+      <ul>
+        <li><strong>Di dalam aplikasi:</strong> Anda dapat menonaktifkan fitur backup otomatis atau keluar (<em>logout</em>) dari akun Google kapan saja melalui menu pengaturan FinLite.</li>
+        <li><strong>Menghapus backup di Google Drive:</strong> buka Google Drive versi web &rarr; <strong>Setelan (Settings)</strong> &rarr; <strong>Kelola aplikasi (Manage apps)</strong> &rarr; cari <strong>FinLite</strong> &rarr; pilih <strong>Hapus data aplikasi tersembunyi</strong>.</li>
+        <li><strong>Mencabut izin akses:</strong> kelola atau cabut akses FinLite kapan saja melalui halaman <strong>Akun Google &rarr; Keamanan &rarr; Koneksi ke aplikasi &amp; layanan pihak ketiga</strong>.</li>
+        <li><strong>Data lokal perangkat:</strong> menghapus aplikasi (uninstall) dari perangkat akan menghapus database lokal FinLite di perangkat tersebut.</li>
+      </ul>
+
+      <h2>6. Privasi Anak</h2>
+      <p>
+        FinLite tidak ditujukan secara khusus untuk anak-anak di bawah usia 13 tahun dan developer tidak secara sengaja mengumpulkan informasi pribadi dari anak-anak.
+      </p>
+
+      <h2>7. Perubahan Kebijakan Privasi</h2>
+      <p>
+        Kebijakan ini dapat diperbarui sewaktu-waktu seiring pengembangan fitur aplikasi. Setiap perubahan akan langsung dipublikasikan pada halaman ini dengan tanggal pembaruan terbaru.
+      </p>
+
+      <h2>8. Kontak</h2>
+      <p>
+        Jika Anda memiliki pertanyaan atau permintaan terkait privasi dan penggunaan data pada FinLite, silakan hubungi:
+      </p>
+      <ul>
+        <li><strong>Developer:</strong> Muhammad 'Arda Rizqy Fauzan</li>
+        <li><strong>Email:</strong> <a href="mailto:ardarizqyfauzan0301@gmail.com">ardarizqyfauzan0301@gmail.com</a></li>
+      </ul>
+    </article>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 FinLite &middot; <a href="index.html">Beranda</a></p>
+  </footer>
+</body>
+</html>
